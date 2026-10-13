@@ -1,0 +1,29 @@
+{
+  "number_of_nonoverlapping_windows": null,
+  "number_of_monthly_windows": 12,
+  "scheme": "monthly",
+  "window_length_days": 14,
+  "average_14day_return": -0.00456902904328015,
+  "median_14day_return": -0.012914340270333946,
+  "fraction_positive": 0.4166666666666667,
+  "worst_14day_return": -0.0457010668542116,
+  "best_14day_return": 0.0336582273552386,
+  "average_btc_buy_hold_return": 0.008987560530145508,
+  "windows_beating_btc": 3,
+  "fee_per_turnover": 0.001,
+  "slippage_per_turnover": 0.0002,
+  "data_type": "Binance spot monthly archived 4h OHLCV",
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "XRPUSDT",
+    "DOGEUSDT",
+    "AVAXUSDT"
+  ],
+  "history_start_utc": "2025-07-15 00:00:00+00:00",
+  "history_end_utc_inclusive": "2026-07-15 00:00:00+00:00",
+  "strategy_source": "roostoo_quant.backtest.engine.build_targets, unchanged",
+  "method": "Signals from completed bar; next open execution; independent initial cash each window; no end liquidation fee",
+  "note": "These are historical simulations, not live or out-of-sample proof. Parameters were not optimized here."
+}
